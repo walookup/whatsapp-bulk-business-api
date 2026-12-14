@@ -8,11 +8,13 @@ Check a whole list for WhatsApp Business accounts: whether each number is on Wha
 - **Get an API key:** https://walookup.com/register?utm_source=github&utm_medium=referral&utm_campaign=walookup_whatsapp-bulk-business-api
 - **Pricing:** https://walookup.com/pricing
 
+The file reports registration and business status separately. Keep empty cells distinct from an explicit false value. A business account flag cannot verify company identity.
+
 ## Products in this repository
 
 | Product | Code | How it runs | Input | Product page |
 |---|---|---|---|---|
-| WhatsApp Bulk Business Check | `ws_business_batch` | Bulk file task | phone number (E.164) | https://walookup.com/products/ws_business_batch |
+| WhatsApp Bulk Business Check | `ws_business_batch` | Bulk file task | phone number (E.164) | https://walookup.com/products/ws_business |
 
 ## WhatsApp Bulk Business Check (`ws_business_batch`)
 
@@ -94,7 +96,7 @@ curl "https://api.walookup.com/api/v1/bulk-tasks/TASK_ID" \
 
 | Column | Example | Description |
 |---|---|---|
-| `identifier` | 12345678900 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 12345678900). |
+| `identifier` | 12135550164 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 12135550164). |
 | `registered` | true | Whether the number is registered on WhatsApp: true or false. When it is not true, every other column in that row is left empty. |
 | `business` | false | Whether the account is a WhatsApp Business account: true or false. |
 
@@ -158,4 +160,4 @@ Process only identifiers you are authorized to check and follow applicable priva
 
 ---
 
-*Last reviewed: 2026-11-30 · Maintained by WA Lookup.*
+*Last reviewed: 2026-12-14 · Maintained by WA Lookup.*
